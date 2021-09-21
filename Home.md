@@ -10,7 +10,7 @@ Grande gama de Produtos para cabelo especializados em: cabelos encaracolados, ca
 Cosméticos
 Compre online produtos para depilação, cera depilatória, dermocosmética, equipamentos de estética, mobiliário de estética, tudo para extensão de pestanas, entre outros.
 
-Manicure e pedicure: tudo para nail art, unhas de gel, verniz gel, acessórios para manicure, acessórios para pedicure, equipamentos como mesa de manicure, catalisador, brocas e muito mais.
+Manicure e pedicure: tudo para nail art, unhas de gel, [verniz gel](https://presencadeluxo.pt/680-verniz-gel), acessórios para manicure, acessórios para pedicure, equipamentos como mesa de manicure, catalisador, brocas e muito mais.
 
 Maquiagem: tudo para maquilhagem em casa ou profissional, pinceis. malas, makeup Andreia, maquilhagem D’orleac, utensílios para maquilhagem, etc.
 
